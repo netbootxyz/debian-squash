@@ -1,5 +1,5 @@
 #!/bin/bash
 set -e
-VERSION="2026.09"
+VERSION="2026.12"
 echo "${VERSION}"
 
